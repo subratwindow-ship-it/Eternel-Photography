@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Eternal Photography Login</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center h-screen">
+
+<div class="bg-white p-10 rounded-xl shadow-lg w-96">
+
+<h1 class="text-3xl font-bold text-center mb-6">
+Eternal Photography
+</h1>
+
+<form id="loginForm">
+
+<input
+type="email"
+id="email"
+placeholder="Enter Email"
+required
+class="w-full p-3 border rounded mb-4">
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required
+class="w-full p-3 border rounded mb-4">
+
+<button
+class="bg-black text-white w-full p-3 rounded hover:bg-gray-800">
+
+Login
+
+</button>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById("loginForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+localStorage.setItem("loggedIn","true");
+
+window.location.href="index.html";
+
+});
+
+</script>
+
+</body>
+</html>
